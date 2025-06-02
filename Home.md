@@ -5,11 +5,6 @@ _Last updated: June 2, 2025_
 
 ---
 
-## 🗂️ Overview
-
-This document outlines the ongoing progress of UI development tasks, focusing on Android development using **Kotlin** and **Jetpack Compose**. It includes setup, UI components, and interaction logic implementation across various features.
-
----
 
 ## ✅ Completed & Upcoming Tasks
 
