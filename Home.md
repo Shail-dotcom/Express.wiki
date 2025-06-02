@@ -6,9 +6,6 @@ _Last updated: June 2, 2025_
 ---
 
 
-
-## ✅ Completed & Upcoming Tasks
-
 | S.No | Task Description | Expected Completion Date | Status |
 |------|------------------|---------------------------|--------|
 | 1 | Set up Android Studio and initialized the project environment | 20-05-2025 | ✅ Completed |
